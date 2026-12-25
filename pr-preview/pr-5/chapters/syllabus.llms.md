@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-24 23:08:15 (PST)
+Last modified: 2026-12-24 23:26:12 (PST)
 
 > **NOTE:**
 >
@@ -215,7 +215,7 @@ Epi 204 is a graduate-level course, and we expect you to be **self-motivated** t
 
 I encourage you to send us anonymous feedback and requests about changes to the class at any time through [Google Forms](https://forms.gle/uHczdp4aSkRKpnCC6). Feel free to be blunt!
 
-Non-anonymous feedback is also always welcome through [Canvas](https://canvas.ucdavis.edu/conversations) or in person, and I'm planning to do a formal mid-quarter evaluation with some specific questions.
+Non-anonymous feedback is also always welcome through [Canvas](https://canvas.ucdavis.edu/conversations) or in person, and I’m planning to do a formal mid-quarter evaluation with some specific questions.
 
 ## 2.6 End-Quarter Course Evaluations
 
@@ -235,7 +235,7 @@ Please complete the end-of-quarter [course evaluations](https://eval.ucdavis.edu
 
 All textbooks listed below are **optional**. We will **not** follow them closely, and the primary content will be the lectures and corresponding notes (<https://morrison-lab.github.io/rme/> with additional files on Canvas).
 
-- The material in the first half of the course relies heavily on *An Introduction to Generalized Linear Models*, 4th ed. (2018), by Dobson, Annette J, and Adrian G Barnett (CRC press: <https://doi.org/10.1201/9781315182780>). Dobson and Barnett’s text is a classic textbook for GLMs. You’ll see its datasets used as examples in the R documentation for \`glm()\` and \`lm()\`, and the book itself provides R code for many of its examples. The UCLA biostatistics MS core course on GLMs (Biostat 200C) used this book when I was there.\
+- The material in the first half of the course relies heavily on *An Introduction to Generalized Linear Models*, 4th ed. (2018), by Dobson, Annette J, and Adrian G Barnett (CRC press: <https://doi.org/10.1201/9781315182780>). Dobson and Barnett’s text is a classic textbook for GLMs. You’ll see its datasets used as examples in the R documentation for `glm()` and `lm()`, and the book itself provides R code for many of its examples. The UCLA biostatistics MS core course on GLMs (Biostat 200C) used this book when I was there.\
   \
   Book self-description: “The original purpose of the book was to present a unified theoretical and conceptual framework for statistical modelling in a way that was accessible to undergraduate students and researchers in other fields.”
 
@@ -257,11 +257,7 @@ The textbooks provide additional information and alternative explanations of som
 
 See the [Canvas Reading List](https://canvas.ucdavis.edu/courses/1077308/external_tools/10944) page for the full up-to-date list.
 
-Several of the texts can also be downloaded **for free** while on the UC Davis network (or [VPN](https://library.ucdavis.edu/vpn/)), for example using the following links:
-
-- Logistic Regression: A Self-Learning Text (3rd ed.), Kleinbaum & Klein, Springer, 2010: <https://link.springer.com/book/10.1007/978-1-4419-1742-3>
-
-- Survival Analysis: A Self-Learning Text (3rd ed.), Kleinbaum & Klein, Springer, 2012: <https://link.springer.com/book/10.1007/978-1-4419-6646-9>
+Several of the texts can also be downloaded **for free** while on the UC Davis network (or [VPN](https://library.ucdavis.edu/vpn/)). For example, use the links to the two Kleinbaum and Klein books.
 
 **Soft-cover copies of Springer texts are also available for \$40** (**cheaper than Amazon**) from the same links through Springer’s MyCopy print-on-demand service. However, it may take a few weeks to ship. This service is available for many of Springer’s texts. Take advantage of it while you have an academic affiliation.
 
@@ -283,7 +279,7 @@ Guides to learning R:
 
 - <https://posit.cloud/learn/primers> Tutorials for basic operations in RStudio
 
-- If you are coming to R from a traditional point-and-click statistics package such as SPSS or SAS, RStudio’s [Thomas Mock](https://twitter.com/thomas_mock) has created a free video webinar titled [A Gentle Introduction to Tidy Statistics In R](https://cloud.rstudio.com/resources/webinars/a-gentle-introduction-to-tidy-statistics-in-r/). 
+- If you are coming to R from a traditional point-and-click statistics package such as SPSS or SAS, RStudio’s [Thomas Mock](https://twitter.com/thomas_mock) has created a free video webinar titled [A Gentle Introduction to Tidy Statistics In R](https://cloud.rstudio.com/resources/webinars/a-gentle-introduction-to-tidy-statistics-in-r/).
 
 - “What They Forgot to Teach You About R”: <https://rstats.wtf/>
 
@@ -367,7 +363,7 @@ Students are now required to provide active confirmation that they are enrolled 
 
 ## 2.13 Academic Conduct
 
-Academic honesty is an important part of the integrity of the University's education. All students are responsible for the academic integrity of the UC Davis campus according to the UC Davis Code of Academic Conduct. This code covers conduct during exams, plagiarism, unauthorized collaboration, misuse of materials, fraud, lying, intimidation, or disruption. The full statement can be found [here](https://studentconduct.ucdavis.edu/conduct/policies/student-conduct-and-discipline-interim#102.01.1). See also: [“Suggestions for Avoiding Academic Misconduct”](https://ossja.ucdavis.edu/suggestions-avoiding-academic-misconduct).
+Academic honesty is an important part of the integrity of the University’s education. All students are responsible for the academic integrity of the UC Davis campus according to the UC Davis Code of Academic Conduct. This code covers conduct during exams, plagiarism, unauthorized collaboration, misuse of materials, fraud, lying, intimidation, or disruption. The full statement can be found [here](https://studentconduct.ucdavis.edu/conduct/policies/student-conduct-and-discipline-interim#102.01.1). See also: [“Suggestions for Avoiding Academic Misconduct”](https://ossja.ucdavis.edu/suggestions-avoiding-academic-misconduct).
 
 You are expected to come to class ready to learn and participate. You are expected to treat your fellow students and the instructors with professional respect, courtesy, sensitivity, and inclusion, in accordance with the UC Davis Principles of Community (<https://excellence.ucdavis.edu/principles-community/>). You should likewise expect and require that the instructors treat you all with professional respect, courtesy, sensitivity, and inclusion.
 
