@@ -1,29 +1,19 @@
-Epi 204 is an introduction to advanced regression methods for
-epidemiological research.
-The first part of the course will focus on
-generalizations of linear regression to binary data (logistic
-regression) and count data (Poisson regression).
-The second part of the
-course will focus on time-to-event data (survival analysis).
-We will
-look at the theoretical underpinnings of the models, but the main
-emphasis will be on formulating models, fitting models to data, and
-interpreting results.
-If time permits, we will also briefly discuss
-ordinal regression.
+Epi 204 is an introduction to advanced regression methods for epidemiological research.
+The first part of the course will focus on generalizations of linear regression to binary data (logistic regression) and count data (Poisson regression).
+The second part of the course will focus on time-to-event data (survival analysis).
+We will look at the theoretical underpinnings of the models,
+but the main emphasis will be on formulating models, fitting models to data, and interpreting results.
+If time permits,
+we will also briefly discuss ordinal regression.
 
-The [schedule of class sessions and a tentative list of specific
-topics](https://canvas.ucdavis.edu/courses/1077308/files/folder/Logistics)
-is available on Canvas
-(and reproduced on the [Schedule](schedule.qmd) page).
+The [schedule of class sessions and a tentative list of specific topics](https://canvas.ucdavis.edu/courses/1077308/files/folder/Logistics) is available on Canvas (and reproduced on the [Schedule](schedule.qmd) page).
 It will be updated regularly as the course progresses.
 
 ### Learning Objectives/Topics Overview
 
 Upon completing the class, students are expected to be able to:
 
-- Perform regression analysis procedures for modeling covariate‐outcome
-  relationships, including:
+- Perform regression analysis procedures for modeling covariate‐outcome relationships, including:
 
   - Maximum likelihood inference for one homogenous sample (weeks 1-2)
 
@@ -83,5 +73,4 @@ The required prerequisites for this class are all of the following:
 
 Additional recommended prior coursework:
 
-- Introduction to Statistical Programming in R: STA 015B, STA 032, STA
-  035A-B, STA 141A, ENV/ECL 224, or BIS 015L
+- Introduction to Statistical Programming in R: STA 015B, STA 032, STA 035A-B, STA 141A, ENV/ECL 224, or BIS 015L
