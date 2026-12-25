@@ -30,6 +30,10 @@ jobs:
         any::tibble
         any::downlit
         any::xml2
+        any::dplyr
+        any::gt
+        any::here
+        any::readxl
       tinytex: true
       # One bare `quarto render` of every declared format, as before.
       formats: ''

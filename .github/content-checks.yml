@@ -35,4 +35,8 @@ checks:
   check-submodule-includes: false
   check-swallowed-citations: false
   check-tautological-equations: false
+  # This site defines no terms: the course's terms are defined in the rme
+  # notes. The data571 and csci481 configs turn it off for the same reason
+  # (gha#2440).
+  check-term-links: false
   check-title-references: false

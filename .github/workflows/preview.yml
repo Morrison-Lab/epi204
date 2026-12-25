@@ -44,6 +44,10 @@ jobs:
         any::tibble
         any::downlit
         any::xml2
+        any::dplyr
+        any::gt
+        any::here
+        any::readxl
       # This repo has a DESCRIPTION for lintr and tooling, but pages do not
       # call its functions, and the old workflow never installed it.
       install-package: false

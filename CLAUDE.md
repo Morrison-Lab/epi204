@@ -4,8 +4,16 @@ Project guidance for Claude Code (CLI, IDE, and the GitHub Action). The same con
 
 ## Project context
 
-`qwt` (Quarto Website Template) is a template repository for [Quarto](https://quarto.org/) websites maintained by the Morrison Lab.
-Downstream repos are created from this template via the GitHub "Use this template" button, so changes here propagate to new books.
+`epi204` is the course logistics site for Epi 204, Quantitative Epidemiology III: Statistical Models, at UC Davis:
+the syllabus and the schedule, published at <https://morrison-lab.github.io/epi204/>.
+The lecture notes are in [`Morrison-Lab/rme`](https://github.com/Morrison-Lab/rme), and these pages link to them by URL or by a cross-site reference such as `@rme:def-mixed-model`.
+These pages moved here from rme
+([rme#1754](https://github.com/Morrison-Lab/rme/issues/1754), following csci201, data571, and csci481).
+Graded material (homework, exams, solutions) lives in the private `Morrison-Lab/epi204g`;
+nothing here may reveal an answer to a graded item.
+`epi204` was that repository's name until it was renamed, so check a clone's contents before pushing from it to this name.
+`chapters/schedule.qmd` draws its tables from `inst/extdata/epi-204-schedule-2026.xlsx`.
+The repository was made from the `Morrison-Lab/qwt` template, so the layout below is qwt's.
 
 Authoritative style guides:
 
@@ -23,9 +31,10 @@ Authoritative style guides:
 - `tools/install-extensions.py`, `tools/install_extensions/` --- `pre-render` step that fetches `coatless-quarto/custom-callout` at a pinned commit into `_extensions/`;
   that extension is under the AGPL 3.0, so it is not vendored (a committed copy would have to ship the license text), and the formats list its filters by path.
   The sites made from qwt receive these files through their `sync-site-scaffolding.yml`, so this is the one copy to edit
-- `tools/racket-engine.R`, `tools/racket-pieces.R`, `tools/racket-eval.rkt`, `chapters/_subfiles/_racket-setup.qmd` --- [the knitr engine that runs `{racket}` chunks](https://github.com/Morrison-Lab/mcs/issues/131).
+- `tools/racket-engine.R`, `tools/racket-pieces.R`, `tools/racket-eval.rkt` --- [the knitr engine that runs `{racket}` chunks](https://github.com/Morrison-Lab/mcs/issues/131).
   qwt ships it but no page here uses it.
-  A page with racket chunks includes `_racket-setup.qmd` once, after the macros include
+  To add a page with racket chunks, make sure that qwt's `chapters/_subfiles/_racket-setup.qmd` is here (copy it from qwt if not).
+  The page includes that subfile once, after the macros include
   (the subfile sources `tools/racket-engine.R` and calls `register_racket_engine()` with the path to `tools/racket-eval.rkt` before its first racket chunk), and the site's `.lintr.R` registers the engine name, as mcs's does.
   mcs, ifp, and dsc receive these files through their `sync-site-scaffolding.yml`,
   so [this is the one copy to edit](https://github.com/Morrison-Lab/qwt/issues/257)
@@ -81,7 +90,9 @@ Mirrors [`.github/copilot-instructions.md`](.github/copilot-instructions.md). Ke
 - **Lists of 3+ items**: use bullet lists rather than comma-separated prose. Always leave a blank line before a markdown bullet list (especially in `.qmd` files).
 - **Code chunks**: HTML output folds code by default: `_quarto-website.yml` sets `code-fold: true` (with `code-tools: true`, so readers can show all code at once), as rme does. Keep the default when the *output* (plot, table) is the point and the code is incidental. Set `#| code-fold: false` on tutorial code, short examples, code that is the main focus, and chunks where the console output is the main content.
 - **R style**: respect `.lintr.R`. Run `lintr::lint_dir()` before declaring R changes done.
-- **Navigation**: `_quarto-website.yml` defines a docked sidebar because `page-navigation: true` builds its previous/next links from the sidebar. Add each new page to both the navbar and the sidebar, in the same order. Keep Home as the first sidebar entry and keep `page-navigation.html` included, which fixes the navbar highlighting that entry would otherwise break (see the README's "Page navigation" section).
+- **Navigation**: `_quarto-website.yml` defines a docked sidebar because `page-navigation: true` builds its previous/next links from the sidebar.
+  Add each new page to both the navbar and the sidebar, in the same order.
+  Keep Home as the first sidebar entry and keep `page-navigation.html` included, which fixes the navbar highlighting that entry would otherwise break.
 - **Quarto chunks**: prefer chunk options as YAML-style `#|` directives, not as inline `r, opt = val` arguments.
 
 ## Working in this repo
@@ -104,12 +115,10 @@ Mirrors [`.github/copilot-instructions.md`](.github/copilot-instructions.md). Ke
 `.claude/settings.json` declares the `Morrison-Lab` marketplace (source:
 [`Morrison-Lab/ai-config`](https://github.com/Morrison-Lab/ai-config)) and enables
 its `ai-config@Morrison-Lab` plugin, along with the `posit-dev-skills` and `sembr`
-marketplaces this template also carries, matching
+marketplaces that qwt also carries, matching
 [`Morrison-Lab/qbt`](https://github.com/Morrison-Lab/qbt). Declaring is not
 installing: a local session still needs `claude plugin install ai-config@Morrison-Lab`
-once. Because this is a template repository, this declaration is copied once into
-every repo created from it --- an omission here silently ships to every downstream
-site.
+once.
 
 ## Pull request expectations
 
@@ -120,7 +129,7 @@ site.
 
 ## Things to avoid
 
-- Adding new top-level dependencies (R packages, Quarto extensions) without a clear reason; this is a template, so every dependency lands in every downstream book.
+- Adding new top-level dependencies (R packages, Quarto extensions) without a clear reason.
 - Reformatting unrelated files.
 - Inventing URLs or citations --- only use sources actually present in `references.bib` or explicitly provided.
 
