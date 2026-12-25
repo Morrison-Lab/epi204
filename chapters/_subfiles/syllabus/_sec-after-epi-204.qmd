@@ -20,4 +20,6 @@ You may also be ready for some of the graduate courses (numbered 200 and above) 
 STA 130A and STA 130B cover more than Epi 202 and Epi 203 do,
 so you may need to study some topics on your own first.
 Check each course's prerequisites in the [UC Davis catalog](https://catalog.ucdavis.edu/courses-subject-code/sta/),
-and ask the instructor if you are not sure that you are ready.
+and ask the instructor
+if you are not sure
+that you are ready.

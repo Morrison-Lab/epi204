@@ -16,8 +16,7 @@ format:
 ::: callout-note
 Here is the syllabus for the **Spring 2026** offering of Epi 204.
 All details are subject to change during the quarter.
-The authoritative, continuously-updated version is posted on
-[Canvas](https://canvas.ucdavis.edu/courses/1077308).
+The authoritative, continuously-updated version is posted on [Canvas](https://canvas.ucdavis.edu/courses/1077308).
 :::
 
 <!-- check-table-captions: allow: a title block, not data -->
