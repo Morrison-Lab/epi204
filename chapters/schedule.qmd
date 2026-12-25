@@ -23,8 +23,6 @@ The authoritative, continuously-updated version is on
 ```{r}
 #| code-fold: true
 
-library(dplyr)
-
 schedule_path <- here::here("inst/extdata/epi-204-schedule-2026.xlsx")
 
 # Combine the per-textbook reading-reference columns into a single labeled
@@ -52,17 +50,17 @@ combine_readings <- function(...) {
 class_schedule <-
   readxl::read_excel(schedule_path, sheet = "Schedule") |>
   # Drop footnote rows and the tentative "Skipped?" row (no real session date).
-  filter(!is.na(Date)) |>
-  mutate(Date = format(as.Date(Date), "%b %d")) |>
-  rowwise() |>
-  mutate(
+  dplyr::filter(!is.na(Date)) |>
+  dplyr::mutate(Date = format(as.Date(Date), "%b %d")) |>
+  dplyr::rowwise() |>
+  dplyr::mutate(
     Readings = combine_readings(
       `Dunn & Smyth sections`, `Dobson sections`,
       `Vittinghoff sections`, `Lecture notes **`
     )
   ) |>
-  ungroup() |>
-  transmute(
+  dplyr::ungroup() |>
+  dplyr::transmute(
     Week, Date, Day,
     Topic = Topics,
     Subtopics,
@@ -97,15 +95,15 @@ Tentative schedule of class sessions (Spring 2026).
 #| code-fold: true
 
 readxl::read_excel(schedule_path, sheet = "Homework and Exams") |>
-  filter(!is.na(Assignments)) |>
-  mutate(
+  dplyr::filter(!is.na(Assignments)) |>
+  dplyr::mutate(
     Topics = gsub("[\r\n]+", " ", Topics),
-    across(
+    dplyr::across(
       c(`Date Assigned`, `Date Due*`, `Date Returned (approx.)`),
       ~ format(as.Date(.x), "%b %d")
     )
   ) |>
-  rename(
+  dplyr::rename(
     `Date due` = `Date Due*`,
     `Date returned (approx.)` = `Date Returned (approx.)`
   ) |>
