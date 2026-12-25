@@ -1,6 +1,8 @@
 All textbooks listed below are **optional**.
 We will **not** follow them closely,
-and the primary content will be the lectures and corresponding notes (<https://morrison-lab.github.io/rme/> with additional files on Canvas).
+and the primary content will be the lectures and corresponding notes
+(<https://morrison-lab.github.io/rme/>
+with additional files on Canvas).
 
 - The material in the first half of the course relies heavily on *An
   Introduction to Generalized Linear Models*, 4th ed. (2018), by Dobson,
@@ -8,8 +10,8 @@ and the primary content will be the lectures and corresponding notes (<https://m
   <https://doi.org/10.1201/9781315182780>).
   Dobson and Barnett's text is a classic textbook
   for GLMs.
-  You'll see its datasets used as examples in the R
-  documentation for \`glm()\` and \`lm()\`, and the book itself provides
+  You'll see its datasets used as examples in the R documentation for `glm()` and `lm()`,
+  and the book itself provides
   R code for many of its examples.
   The UCLA biostatistics MS core course
   on GLMs (Biostat 200C) used this book when I was there.\
@@ -43,7 +45,8 @@ and the primary content will be the lectures and corresponding notes (<https://m
   *Generalized Linear Mixed Models: Modern Concepts, Methods and <!-- check-forward-crossrefs: allow: a book title --> <!-- check-serial-comma: allow -->
   Applications* (Routledge): <https://www.routledge.com/Generalized-Linear-Mixed-Models-Modern-Concepts-Methods-and-Applications/Stroup-Ptukhina-Garai/p/book/9781498755566>
 
-The "self-learning" books by Kleinbaum and Klein are less mathematical than this course, but provide lots of helpful practice problems:
+The "self-learning" books by Kleinbaum and Klein are less mathematical than this course,
+but provide lots of helpful practice problems:
 
 - Logistic Regression: A Self-Learning Text (3rd ed.), Kleinbaum & Klein, Springer, 2010: <https://link.springer.com/book/10.1007/978-1-4419-1742-3>
 
@@ -53,11 +56,9 @@ The textbooks provide additional information and alternative explanations of som
 
 See the [Canvas Reading List](https://canvas.ucdavis.edu/courses/1077308/external_tools/10944) page for the full up-to-date list.
 
-Several of the texts can also be downloaded **for free** while on the UC Davis network (or [VPN](https://library.ucdavis.edu/vpn/)), for example using the following links:
-
-- Logistic Regression: A Self-Learning Text (3rd ed.), Kleinbaum & Klein, Springer, 2010: <https://link.springer.com/book/10.1007/978-1-4419-1742-3>
-
-- Survival Analysis: A Self-Learning Text (3rd ed.), Kleinbaum & Klein, Springer, 2012: <https://link.springer.com/book/10.1007/978-1-4419-6646-9>
+Several of the texts can also be downloaded **for free**
+while on the UC Davis network (or [VPN](https://library.ucdavis.edu/vpn/)).
+For example, use the links to the two Kleinbaum and Klein books.
 
 **Soft-cover copies of Springer texts are also available for \$40**
 (**cheaper than Amazon**) <!-- check-ai-tells: allow: a price comparison --> from the same links through Springer's MyCopy

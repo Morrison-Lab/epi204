@@ -1,6 +1,9 @@
 Epi 204 is part of the core curriculum for the Epidemiology MS and PhD programs,
 and the Epidemiology doctoral pre-qualifying written exam (PQE) will cover this course's content.
-In order to prepare the PhD students for the PQE, this course will include two in-class midterm exams and an in-person final exam (Tuesday, June 9, 10:30 a.m. -- 12:30 p.m.), each containing questions similar to those on the PQE.
+In order to prepare the PhD students for the PQE,
+this course will include two in-class midterm exams
+and an in-person final exam (Tuesday, June 9, 10:30 a.m. -- 12:30 p.m.),
+each containing questions similar to those on the PQE.
 
 **Note sheets are not allowed for these exams.**
 
@@ -19,5 +22,6 @@ Doing so will not affect your course grade.**
 
 Epi 204 is a graduate-level course,
 and we expect you to be **self-motivated** to learn this material,
-as you will need to use it for qualifying exams, your dissertations,
+as you will need to use it
+for qualifying exams, your dissertations,
 and the rest of your careers.
