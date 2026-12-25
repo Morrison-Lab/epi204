@@ -46,6 +46,10 @@ website:
     left:
       - text: "Home"
         href: index.qmd
+      - text: "Syllabus"
+        href: chapters/syllabus.qmd
+      - text: "Schedule"
+        href: chapters/schedule.qmd
       - text: "Lecture Notes"
         href: https://morrison-lab.github.io/rme/
     right:
@@ -69,6 +73,8 @@ website:
     contents:
       - text: "Home"
         href: index.qmd
+      - chapters/syllabus.qmd
+      - chapters/schedule.qmd
 
 callouty-theorem:
   thm:
