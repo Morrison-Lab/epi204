@@ -12,4 +12,6 @@ as taught in Spring Quarter 2026
 at the [University of California, Davis](https://www.ucdavis.edu/)
 by [Douglas Ezra Morrison](https://d-morrison.github.io/).
 
-The lecture notes are on the [Regression Models for Epidemiology](https://morrison-lab.github.io/rme/) site.
+- The [syllabus](chapters/syllabus.qmd) gives the course policies and grading.
+- The [schedule](chapters/schedule.qmd) gives the topic, readings, and deadlines for each class session.
+- The lecture notes are on the [Regression Models for Epidemiology](https://morrison-lab.github.io/rme/) site.
