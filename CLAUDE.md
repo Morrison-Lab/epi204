@@ -33,7 +33,7 @@ Authoritative style guides:
   The sites made from qwt receive these files through their `sync-site-scaffolding.yml`, so this is the one copy to edit
 - `tools/racket-engine.R`, `tools/racket-pieces.R`, `tools/racket-eval.rkt` --- [the knitr engine that runs `{racket}` chunks](https://github.com/Morrison-Lab/mcs/issues/131).
   qwt ships it but no page here uses it.
-  A page with racket chunks would first need qwt's `chapters/_subfiles/_racket-setup.qmd`, which this repository leaves out.
+  To add a page with racket chunks, make sure that qwt's `chapters/_subfiles/_racket-setup.qmd` is here (copy it from qwt if not).
   The page includes that subfile once, after the macros include
   (the subfile sources `tools/racket-engine.R` and calls `register_racket_engine()` with the path to `tools/racket-eval.rkt` before its first racket chunk), and the site's `.lintr.R` registers the engine name, as mcs's does.
   mcs, ifp, and dsc receive these files through their `sync-site-scaffolding.yml`,
