@@ -1,0 +1,15 @@
+# Epi 204 Course Logistics
+
+Code
+
+Published
+
+Last modified: 2026-12-24 23:04:43 (PST)
+
+# Welcome
+
+Here are the course logistics for Epi 204, Quantitative Epidemiology III: Statistical Models, as taught in Spring Quarter 2026 at the [University of California, Davis](https://www.ucdavis.edu/) by [Douglas Ezra Morrison](https://d-morrison.github.io/).
+
+The lecture notes are on the [Regression Models for Epidemiology](https://morrison-lab.github.io/rme/) site.
+
+Back to top

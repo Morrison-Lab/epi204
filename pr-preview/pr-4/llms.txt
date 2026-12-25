@@ -1,0 +1,8 @@
+# Epi 204 Course Logistics
+
+> Syllabus and schedule for Epi 204, Quantitative Epidemiology III: Statistical Models, at the University of California, Davis
+
+## Pages
+
+- [Epi 204 Course Logistics](https://morrison-lab.github.io/epi204/index.llms.md)
+- [Chapter 1: Introduction](https://morrison-lab.github.io/epi204/chapters/chapter1.llms.md)
