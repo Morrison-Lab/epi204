@@ -17,7 +17,8 @@ These pages [moved here from rme](https://github.com/Morrison-Lab/rme/issues/175
 ## Build
 
 Run `git submodule update --init --recursive` once after cloning.
-`quarto preview` serves the site with live reload, and `quarto render` builds every format.
+`quarto preview` serves the site with live reload.
+`quarto render` builds every format.
 
 The repository uses the layout of the [`Morrison-Lab/qwt`](https://github.com/Morrison-Lab/qwt) template.
 The contributor instructions in [`CLAUDE.md`](CLAUDE.md) describe the files the template supplies and the checks each pull request runs.
