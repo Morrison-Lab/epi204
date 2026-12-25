@@ -1,4 +1,5 @@
-There will be five graded homework assignments, as well as additional ungraded exercises and readings.
+There will be five graded homework assignments,
+as well as additional ungraded exercises and readings.
 Each homework assignment is worth 5% of your final grade (25% cumulative).
 The homework assignments are always due at 5pm Pacific (see [schedule](https://canvas.ucdavis.edu/courses/1077308/files/folder/Logistics)).
 See the Late Work policy in @sec-late-work.
@@ -6,9 +7,12 @@ See the Late Work policy in @sec-late-work.
 ### Homework Submission Format
 
 Homework submissions **must** be **typed** and **submitted digitally** as a **PDF** [on Canvas](https://canvas.ucdavis.edu/courses/1077308/assignments).
-Regardless of whether you compose your submission in Quarto,
-RMarkdown, MS Word, Google Docs, or any other system, you must convert it to PDF before submitting.
-Doing so minimizes the chance that your submission will look different to us than it does to you.
+Regardless of whether you compose your submission
+in Quarto, RMarkdown, MS Word, Google Docs, or any other system,
+you must convert it to PDF before submitting.
+Doing so minimizes the chance
+that your submission will look different to us
+than it does to you.
 
 Homework solutions should use a journal article or technical report format.
 Tables and figures should have numbers and captions,
@@ -23,24 +27,32 @@ This system will be taught in class.
 
 ### Late Work {#sec-late-work}
 
-Requests for extensions due to foreseeable issues should be submitted at least 24 hours prior to the due date (i.e., by 5pm Pacific time, one day before the due date).
+Requests for extensions due to foreseeable issues should be submitted
+at least 24 hours prior to the due date
+(i.e., by 5pm Pacific time, one day before the due date).
 
 Unless otherwise noted,
 every assignment has an automatic **24-hour, no-questions-asked extension,
-which will be programmed into Canvas by allowing submissions without penalty for 24 hours after the due date.**
+which will be programmed into Canvas
+by allowing submissions without penalty
+for 24 hours after the due date.**
 However, this course moves very quickly,
 and you should aim to submit assignments on time.
 
 If you have not submitted your homework by the extended deadline,
-you are still encouraged to complete the assignments in order to learn the material.
+you are still encouraged to complete the assignments
+in order to learn the material.
 
 ### Collaboration
 
 We strongly encourage you to study together and discuss homework problems.
 You are also encouraged to share questions and answers on [Canvas Discussions](https://canvas.ucdavis.edu/courses/1077308/discussion_topics).
 However, you must list your collaborators at the top of your submissions,
-and you must write up your final homework answers individually to make sure you are learning the material.
-Do not turn in work that is identical to any other student's work.
+and you must write up your final homework answers individually
+to make sure
+you are learning the material.
+Do not turn in work
+that is identical to any other student's work.
 
 ### Artificial Intelligence
 
@@ -59,9 +71,14 @@ Accurately self-grading each homework is 1% of your grade (5% cumulative).
 The instructor and TA will spot-check your self-grading,
 and you are encouraged to ask for help with self-grading during office hours.
 
-Your self-graded homework solutions are due on Canvas at 5pm, 1 week after the solutions are provided.
-**Self-grading should include specific, detailed annotations on each sub-problem marking where you made mistakes, what your mistake was, and what a correct answer would have been.
-In other words, give yourself the feedback
+Your self-graded homework solutions are due on Canvas at 5pm,
+1 week after the solutions are provided.
+**Self-grading should include specific, detailed annotations on each sub-problem
+marking where you made mistakes,
+what your mistake was,
+and what a correct answer would have been.
+In other words,
+give yourself the feedback
 that you think an ideal TA would give.**
 Handwritten self-grading annotations are acceptable.
 
@@ -71,7 +88,8 @@ Self-grading serves multiple purposes:
 
 - It motivates the students to learn from their mistakes.
 
-You are also welcome to opt out of self-grading, in whole or in part.
+You are also welcome to opt out of self-grading,
+in whole or in part.
 If you do not complete your self-grading for an assignment by the corresponding deadline,
 we will assume
 that you want us to grade it for you,
@@ -97,12 +115,16 @@ so you should plan to **spend up to eight hours per week studying outside of cla
 Please actively manage and track your time.
 
 **If you find yourself spending more than eight hours per week on this course**,
-please contact the instructor and TA to discuss how we can help you become more efficient and effective in the course.
+please contact the instructor and TA
+to discuss how we can help you become more efficient and effective in the course.
 
 **Please track the time you spend on this course.**
 Accurately tracking your time is an important habit to build for your career.
 If you have concerns about the workload for this course,
 we are glad to discuss them with you,
-and our first question will be, "how much time have you spent on this course per week, and how much time are you spending on each task (reading, problem-solving, typesetting homework, etc)?"
+and our first question will be,
+"how much time have you spent on this course per week,
+and how much time are you spending on each task
+(reading, problem-solving, typesetting homework, etc)?"
 Ezra uses <https://toggl.com/> to track his time.
 You should use whatever system works best for you.
